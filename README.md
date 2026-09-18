@@ -1,5 +1,5 @@
 # Dev-Melo
-portfólio
+sobre mim
 <div align="center">
 
 # Miriele Melo
@@ -53,7 +53,6 @@ Product                   UX/UI · Interior Design · Front end
 ## Projetos em destaque
 
 > Estou organizando alguns estudos para apresentá-los como portfólio acadêmico aqui no GitHub.
-
 
 
 ### 🎨 Product Experience
