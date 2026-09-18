@@ -12,9 +12,9 @@ Desenvolvendo projetos pessoais e acadêmicos
 
 <br>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Thiago%20Lopes-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/miriele-freitas/)
-[![Email](https://img.shields.io/badge/Email-lopesthiago247%40gmail.com-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:freitasmiriele08@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Dev--LopesT-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/melomiriele)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Miriele%20Melo-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/miriele-freitas/)
+[![Email](https://img.shields.io/badge/Email-freitasmiriele08@gmail.com-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:freitasmiriele08@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Dev--Melo-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/melomiriele)
 
 </div>
 
