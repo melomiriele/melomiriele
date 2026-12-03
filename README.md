@@ -75,6 +75,8 @@ Portal onde o candidato estuda 12 temas de metodologias ágeis, faz uma prova co
 | Certificado | Instituição | Carga horária |
 |---|---|---|
 | Escola de Inovadores — 21ª edição | INOVA CPS (Centro Paula Souza) | 50 h |
+| IT Essentials 8 | Cisco Networking Academy | 70 h |
+| Linux Unhatched | Cisco Networking Academy e NDG | 8 h |
 
 Todos os certificados estão em **[melomiriele/certificados](https://github.com/melomiriele/certificados)**.
 
