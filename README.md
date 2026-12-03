@@ -1,6 +1,6 @@
 <div align="center">
 
-# Olá, eu sou a Miriele 👋
+# Olá, eu sou a Miriele
 
 ### Designer de Interiores · Estudante de Desenvolvimento de Software Multiplataforma
 
